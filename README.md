@@ -23,15 +23,15 @@ Welcome to my GitHub profile. I'm Joanne, a software engineer for over 16 years 
 ## Latest Videos
 
 <!-- VIDEOS:START -->
+- [CSMA/CD vs. CSMA/CA: Why Wired and Wireless Handle Collisions Differently](https://www.youtube.com/watch?v=DB26VH-HAPg)
+
+- [Circuit vs. Packet Switching](https://www.youtube.com/watch?v=jl49BBl0jJE)
+
+- [Symmetric vs. Asymmetric Encryption: How HTTPS Actually Works](https://www.youtube.com/watch?v=WiE00GZTb5M)
+
 - [Why Isn&#39;t My S3 Change Showing Up?](https://www.youtube.com/shorts/2iOj2Hb_XIQ)
 
 - [Client-Server vs. Peer-to-Peer &lpar;and How HTTP Works&rpar;](https://www.youtube.com/watch?v=8gZvA_mwzic)
-
-- [Why IPv4 Ran Out and How IPv6 Fixes It](https://www.youtube.com/watch?v=VSjSQvJ4SQ0)
-
-- [Why HTTP Has No Memory: Cookies and Caching Explained](https://www.youtube.com/watch?v=qsqve77-PnM)
-
-- [The Single Biggest IAM Mistake](https://www.youtube.com/shorts/tKK8GnoXX8s)
 <!-- VIDEOS:END -->
 
 ## Latest Podcast Episodes
