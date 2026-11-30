@@ -23,15 +23,15 @@ Welcome to my GitHub profile. I'm Joanne, a software engineer for over 16 years 
 ## Latest Videos
 
 <!-- VIDEOS:START -->
+- [Distance-Vector Routing Explained: Bellman-Ford and Count-to-Infinity](https://www.youtube.com/watch?v=Nu4VOvx8VgI)
+
+- [Dijkstra&#39;s Algorithm Worked Example, Table by Table](https://www.youtube.com/watch?v=O2LN3LZ7cKE)
+
+- [Link-State Routing Explained: Dijkstra&#39;s Algorithm in Networking](https://www.youtube.com/watch?v=P-ibB8yJXvw)
+
 - [CSMA/CD vs. CSMA/CA: Why Wired and Wireless Handle Collisions Differently](https://www.youtube.com/watch?v=DB26VH-HAPg)
 
 - [Circuit vs. Packet Switching](https://www.youtube.com/watch?v=jl49BBl0jJE)
-
-- [Symmetric vs. Asymmetric Encryption: How HTTPS Actually Works](https://www.youtube.com/watch?v=WiE00GZTb5M)
-
-- [Why Isn&#39;t My S3 Change Showing Up?](https://www.youtube.com/shorts/2iOj2Hb_XIQ)
-
-- [Client-Server vs. Peer-to-Peer &lpar;and How HTTP Works&rpar;](https://www.youtube.com/watch?v=8gZvA_mwzic)
 <!-- VIDEOS:END -->
 
 ## Latest Podcast Episodes
