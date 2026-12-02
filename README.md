@@ -37,6 +37,8 @@ Welcome to my GitHub profile. I'm Joanne, a software engineer for over 16 years 
 ## Latest Podcast Episodes
 
 <!-- PODCASTS:START -->
+- [No One Is Coming to Save You: Donna Kreisler on Going From $300 to Three Companies](https://podcasters.spotify.com/pod/show/hercareerunplugged/episodes/No-One-Is-Coming-to-Save-You-Donna-Kreisler-on-Going-From-300-to-Three-Companies-e3t83vs)
+
 - [revert: &quot;fix: removed nodeAffinity to the CEO&quot;](https://www.chaotictoejam.com/chaotic-commits/episodes/revert-fix-removed-nodeaffinity-to-the-ceo)
 
 - [log: the bug was older than the headline](https://chaotictoejam.com)
@@ -44,8 +46,6 @@ Welcome to my GitHub profile. I'm Joanne, a software engineer for over 16 years 
 - [From Craigslist to CEO: Paige Wiese on Turning a Setback Into a 15-Year Agency](https://podcasters.spotify.com/pod/show/hercareerunplugged/episodes/From-Craigslist-to-CEO-Paige-Wiese-on-Turning-a-Setback-Into-a-15-Year-Agency-e3scn66)
 
 - [fix: removed nodeAffinity to the CEO](https://chaotictoejam.com)
-
-- [cast: not everything is a boolean](https://chaotictoejam.com)
 <!-- PODCASTS:END -->
 
 🚩 CTF flag hidden somewhere on [chaotictoejam.com](https://chaotictoejam.com) — some things are better left in the source.
