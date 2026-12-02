@@ -23,15 +23,15 @@ Welcome to my GitHub profile. I'm Joanne, a software engineer for over 16 years 
 ## Latest Videos
 
 <!-- VIDEOS:START -->
-- [Distance-Vector Routing Explained: Bellman-Ford and Count-to-Infinity](https://www.youtube.com/watch?v=Nu4VOvx8VgI)
+- [Reading RDT Finite-State Machines: rdt2.0 to rdt2.2, Step by Step](https://www.youtube.com/watch?v=gNUGgcffzMg)
 
-- [Dijkstra&#39;s Algorithm Worked Example, Table by Table](https://www.youtube.com/watch?v=O2LN3LZ7cKE)
+- [Building Reliable Data Transfer from Scratch &lpar;rdt1.0 to 2.2&rpar;](https://www.youtube.com/watch?v=hokLGojBEVM)
 
-- [Link-State Routing Explained: Dijkstra&#39;s Algorithm in Networking](https://www.youtube.com/watch?v=P-ibB8yJXvw)
+- [OSPF Explained: Areas, the Backbone, and LSAs](https://www.youtube.com/watch?v=b7WgOrbfQpA)
 
-- [CSMA/CD vs. CSMA/CA: Why Wired and Wireless Handle Collisions Differently](https://www.youtube.com/watch?v=DB26VH-HAPg)
+- [The Hidden Terminal Problem in Wi-Fi &lpar;and How RTS/CTS Fixes It&rpar;](https://www.youtube.com/watch?v=okuI9LqDVeI)
 
-- [Circuit vs. Packet Switching](https://www.youtube.com/watch?v=jl49BBl0jJE)
+- [Generalized Forwarding: Match-Plus-Action and How SDN Works](https://www.youtube.com/watch?v=rTiVcfwJ5jc)
 <!-- VIDEOS:END -->
 
 ## Latest Podcast Episodes
