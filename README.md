@@ -23,15 +23,15 @@ Welcome to my GitHub profile. I'm Joanne, a software engineer for over 16 years 
 ## Latest Videos
 
 <!-- VIDEOS:START -->
+- [HTTP APIs Are ~70% Cheaper Than REST APIs](https://www.youtube.com/shorts/essf1vosV6A)
+
+- [The Heap Mistake That Costs You O&lpar;n log n&rpar;](https://www.youtube.com/shorts/tehOP6GkxoQ)
+
 - [Reading RDT Finite-State Machines: rdt2.0 to rdt2.2, Step by Step](https://www.youtube.com/watch?v=gNUGgcffzMg)
 
 - [Building Reliable Data Transfer from Scratch &lpar;rdt1.0 to 2.2&rpar;](https://www.youtube.com/watch?v=hokLGojBEVM)
 
 - [OSPF Explained: Areas, the Backbone, and LSAs](https://www.youtube.com/watch?v=b7WgOrbfQpA)
-
-- [The Hidden Terminal Problem in Wi-Fi &lpar;and How RTS/CTS Fixes It&rpar;](https://www.youtube.com/watch?v=okuI9LqDVeI)
-
-- [Generalized Forwarding: Match-Plus-Action and How SDN Works](https://www.youtube.com/watch?v=rTiVcfwJ5jc)
 <!-- VIDEOS:END -->
 
 ## Latest Podcast Episodes
