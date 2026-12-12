@@ -23,6 +23,8 @@ Welcome to my GitHub profile. I'm Joanne, a software engineer for over 16 years 
 ## Latest Videos
 
 <!-- VIDEOS:START -->
+- [A Template Is the Recipe. A Stack Is the Meal.](https://www.youtube.com/shorts/v5t-MxnhoJY)
+
 - [3 Things to Say Out Loud Before You Code DP](https://www.youtube.com/shorts/L_1Xnk6elD0)
 
 - [A VPC Is Your Own Private Neighborhood](https://www.youtube.com/shorts/xTCRc04HfWM)
@@ -30,8 +32,6 @@ Welcome to my GitHub profile. I'm Joanne, a software engineer for over 16 years 
 - [Why Dynamic Programming Causes Panic](https://www.youtube.com/shorts/9Kx6vIzCkP8)
 
 - [RAG on AWS, Bedrock Knowledge Bases in One Diagram](https://www.youtube.com/watch?v=-VwpvV2X_tk)
-
-- [HTTP APIs Are ~70% Cheaper Than REST APIs](https://www.youtube.com/shorts/essf1vosV6A)
 <!-- VIDEOS:END -->
 
 ## Latest Podcast Episodes
