@@ -37,6 +37,8 @@ Welcome to my GitHub profile. I'm Joanne, a software engineer for over 16 years 
 ## Latest Podcast Episodes
 
 <!-- PODCASTS:START -->
+- [Stop Being Treated Like a Volunteer: Sabrina Runbeck on Turning Expertise Into Influence](https://podcasters.spotify.com/pod/show/hercareerunplugged/episodes/Stop-Being-Treated-Like-a-Volunteer-Sabrina-Runbeck-on-Turning-Expertise-Into-Influence-e3u6gul)
+
 - [release: 2026 wrapped, with receipts](https://www.chaotictoejam.com/chaotic-commits/episodes/release-2026-wrapped-with-receipts)
 
 - [No One Is Coming to Save You: Donna Kreisler on Going From $300 to Three Companies](https://podcasters.spotify.com/pod/show/hercareerunplugged/episodes/No-One-Is-Coming-to-Save-You-Donna-Kreisler-on-Going-From-300-to-Three-Companies-e3t83vs)
@@ -44,8 +46,6 @@ Welcome to my GitHub profile. I'm Joanne, a software engineer for over 16 years 
 - [revert: &quot;fix: removed nodeAffinity to the CEO&quot;](https://www.chaotictoejam.com/chaotic-commits/episodes/revert-fix-removed-nodeaffinity-to-the-ceo)
 
 - [log: the bug was older than the headline](https://chaotictoejam.com)
-
-- [From Craigslist to CEO: Paige Wiese on Turning a Setback Into a 15-Year Agency](https://podcasters.spotify.com/pod/show/hercareerunplugged/episodes/From-Craigslist-to-CEO-Paige-Wiese-on-Turning-a-Setback-Into-a-15-Year-Agency-e3scn66)
 <!-- PODCASTS:END -->
 
 🚩 CTF flag hidden somewhere on [chaotictoejam.com](https://chaotictoejam.com) — some things are better left in the source.
