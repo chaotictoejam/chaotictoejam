@@ -23,15 +23,15 @@ Welcome to my GitHub profile. I'm Joanne, a software engineer for over 16 years 
 ## Latest Videos
 
 <!-- VIDEOS:START -->
+- [The Redirect IS the System Design Answer](https://www.youtube.com/shorts/7JgwTkPFQgg)
+
+- [Cost Explorer, Catching a Runaway Bill Fast](https://www.youtube.com/watch?v=EUCOdQ6EWKw)
+
 - [A Template Is the Recipe. A Stack Is the Meal.](https://www.youtube.com/shorts/v5t-MxnhoJY)
 
 - [3 Things to Say Out Loud Before You Code DP](https://www.youtube.com/shorts/L_1Xnk6elD0)
 
 - [A VPC Is Your Own Private Neighborhood](https://www.youtube.com/shorts/xTCRc04HfWM)
-
-- [Why Dynamic Programming Causes Panic](https://www.youtube.com/shorts/9Kx6vIzCkP8)
-
-- [RAG on AWS, Bedrock Knowledge Bases in One Diagram](https://www.youtube.com/watch?v=-VwpvV2X_tk)
 <!-- VIDEOS:END -->
 
 ## Latest Podcast Episodes
