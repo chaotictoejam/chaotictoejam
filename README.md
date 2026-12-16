@@ -23,6 +23,8 @@ Welcome to my GitHub profile. I'm Joanne, a software engineer for over 16 years 
 ## Latest Videos
 
 <!-- VIDEOS:START -->
+- [SQS vs SNS vs EventBridge, Fast](https://www.youtube.com/shorts/zFkbN9i5RsE)
+
 - [The Redirect IS the System Design Answer](https://www.youtube.com/shorts/7JgwTkPFQgg)
 
 - [Cost Explorer, Catching a Runaway Bill Fast](https://www.youtube.com/watch?v=EUCOdQ6EWKw)
@@ -30,8 +32,6 @@ Welcome to my GitHub profile. I'm Joanne, a software engineer for over 16 years 
 - [A Template Is the Recipe. A Stack Is the Meal.](https://www.youtube.com/shorts/v5t-MxnhoJY)
 
 - [3 Things to Say Out Loud Before You Code DP](https://www.youtube.com/shorts/L_1Xnk6elD0)
-
-- [A VPC Is Your Own Private Neighborhood](https://www.youtube.com/shorts/xTCRc04HfWM)
 <!-- VIDEOS:END -->
 
 ## Latest Podcast Episodes
