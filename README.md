@@ -23,6 +23,8 @@ Welcome to my GitHub profile. I'm Joanne, a software engineer for over 16 years 
 ## Latest Videos
 
 <!-- VIDEOS:START -->
+- [A Database That Sizes Itself](https://www.youtube.com/shorts/PW0wfhFGVKE)
+
 - [2 Mistakes That Sink Notification System Qs](https://www.youtube.com/shorts/WtpGXX4is1w)
 
 - [SQS vs SNS vs EventBridge, Fast](https://www.youtube.com/shorts/zFkbN9i5RsE)
@@ -30,8 +32,6 @@ Welcome to my GitHub profile. I'm Joanne, a software engineer for over 16 years 
 - [The Redirect IS the System Design Answer](https://www.youtube.com/shorts/7JgwTkPFQgg)
 
 - [Cost Explorer, Catching a Runaway Bill Fast](https://www.youtube.com/watch?v=EUCOdQ6EWKw)
-
-- [A Template Is the Recipe. A Stack Is the Meal.](https://www.youtube.com/shorts/v5t-MxnhoJY)
 <!-- VIDEOS:END -->
 
 ## Latest Podcast Episodes
