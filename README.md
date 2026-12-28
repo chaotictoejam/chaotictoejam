@@ -23,6 +23,8 @@ Welcome to my GitHub profile. I'm Joanne, a software engineer for over 16 years 
 ## Latest Videos
 
 <!-- VIDEOS:START -->
+- [Lambda vs ECS vs EKS, Explained Fast](https://www.youtube.com/shorts/1pIgJfCHnkM)
+
 - [Stop Hand-Writing Retry Logic](https://www.youtube.com/shorts/nGW53DjLCp0)
 
 - [In DynamoDB, More Tables Is a Red Flag](https://www.youtube.com/shorts/yLHj_PtlxYk)
@@ -30,8 +32,6 @@ Welcome to my GitHub profile. I'm Joanne, a software engineer for over 16 years 
 - [Bedrock Agents vs Step Functions](https://www.youtube.com/watch?v=b42f7GOaQ9E)
 
 - [A Database That Sizes Itself](https://www.youtube.com/shorts/PW0wfhFGVKE)
-
-- [2 Mistakes That Sink Notification System Qs](https://www.youtube.com/shorts/WtpGXX4is1w)
 <!-- VIDEOS:END -->
 
 ## Latest Podcast Episodes
